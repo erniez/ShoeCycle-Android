@@ -21,8 +21,8 @@ A Kotlin-based native Android application for tracking running shoe usage and di
 
 ## Requirements
 
-- Android 7.0 (API level 24) or higher
-- Java 8 or higher
+- Android 8.0 (API level 26) or higher
+- Java 11 or higher
 
 ## Setup
 

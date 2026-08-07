@@ -13,13 +13,13 @@ if (file("google-services.json").exists()) {
 
 android {
     namespace = "com.shoecycle"
-    compileSdk = 35
+    compileSdk = 36
 
     defaultConfig {
         applicationId = "com.shoecycle"
         minSdk = 26
-        targetSdk = 35
-        versionCode = 15
+        targetSdk = 36
+        versionCode = 16
         versionName = "1.0"
 
         testInstrumentationRunner = "androidx.test.runner.AndroidJUnitRunner"
